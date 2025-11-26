@@ -1,3 +1,7 @@
+A website for tracking and analyzing financial data.  
+Visualize trends, manage budgets, and make informed decisions.  
+Built for users who want simple and clear financial insights.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
